@@ -1,0 +1,15 @@
+## Contexto
+
+Uma empresa remunera vendedores por comissão.
+
+## Objetivo
+
+Praticar funções com retorno.
+
+## Enunciado
+
+Crie uma função que receba:
+ - Valor vendido
+ - Percentual de comissão
+
+Retorne a comissão calculada.
