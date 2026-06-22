@@ -56,11 +56,11 @@ estudos-python/
 
 ### Funções
 
-- [ ] Criação de funções
-- [ ] Parâmetros e argumentos
-- [ ] Retorno de valores
-- [ ] Funções lambda
-- [ ] Recursividade
+- [x] Criação de funções
+- [x] Parâmetros e argumentos
+- [x] Retorno de valores
+- [x] Funções lambda
+- [x] Recursividade
 
 ### Manipulação de Arquivos
 
